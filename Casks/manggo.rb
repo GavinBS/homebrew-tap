@@ -1,6 +1,6 @@
 cask "manggo" do
-  version "1.4.4"
-  sha256 "61549fb9bbac3a32ccc8d7ca5e5b532568a3795233efa41326caf2374a07ba8f"
+  version "1.5.1"
+  sha256 "0fa63006b97e9f83b460d2f81a134f4ba8ca3debc2834ece6ad24abef7e71941"
 
   url "https://gitcode.com/Pylogmon/Manggo/releases/download/#{version}/manggo-#{version}-arm64.dmg"
   name "Manggo"
